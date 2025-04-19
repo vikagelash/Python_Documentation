@@ -1,0 +1,4 @@
+You can write and read like this without deleting content inside!
+is!
+You can add and read file like this!
+Nothing will be deleted this way!
